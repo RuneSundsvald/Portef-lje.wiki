@@ -1,3 +1,4 @@
+WIP
 hvad her jag lært i GF2
 c#
 Jeg har lært at lave de mest besale programer hved brug af console writeline/readline
